@@ -81,6 +81,7 @@
 ## Investment
 
 - [Awesome Incubators](https://github.com/ahmadnassri/awesome-incubators) - A curated list of startup incubators around the globe.
+- [Creditable First Check Atlas](https://creditable.vc/first-check/lead-investors) - Find pre-seed and seed investors by lead role, check announcements and see where to pitch.
 - [Awesome Accelerators](https://github.com/ahmadnassri/awesome-accelerators) - A curated list of startup accelerators around the globe.
 - [Seed-DB](http://www.seed-db.com/) - A database of seed accelerators and their companies.
 
