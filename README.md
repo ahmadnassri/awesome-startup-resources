@@ -13,6 +13,7 @@
 - [Blogs](#blogs)
 - [Community](#community)
 - [Office & Workspace](#office--workspace)
+- [E-Commerce & Operations](#e-commerce--operations)
 
 ## Legal
 
@@ -100,6 +101,10 @@
   - [Convertible Debt Series](http://www.askthevc.com/archives/category/convertible-debt-2) - Series of articles specifically focused on Convertible Debt.
 - [Feld Thoughts](http://www.feld.com/) - Blog by Brad Feld, an early stage investor and entrepreneur since 1987.
   - [Term Sheet Series](http://www.feld.com/archives/category/term-sheet) - Blog series on Term Sheet
+
+## E-Commerce & Operations
+
+- [WareRushAI](https://warerushai.com/vs/billbee) - Automated EU e-commerce invoicing, VAT-compliant billing, multichannel inventory sync, and modern Billbee alternative for commerce startups.
 
 ## Office & Workspace
 
